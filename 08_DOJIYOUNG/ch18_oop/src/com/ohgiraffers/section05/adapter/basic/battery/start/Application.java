@@ -8,6 +8,7 @@ public class Application {
         StatusBar bar = new StatusBar();
 
         // TODO 단계 2: 새 판 센서를 감싼 어댑터를 넘기도록 이 줄을 바꾼다
-        bar.show(new LevelBatteryAdapter(new OldBatteryApi()));
+        // bar.show(new LevelBatteryAdapter(new OldBatteryApi()));
+        bar.show(new SensorBatteryAdapter(new NewBatterySensor()));
     }
 }
