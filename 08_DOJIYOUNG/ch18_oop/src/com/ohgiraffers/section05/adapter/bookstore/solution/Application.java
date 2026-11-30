@@ -16,6 +16,8 @@ public class Application {
         OrderService orderService = new OrderService();
         PaymentGateway cardPay = new CardPayAdapter();
         PaymentGateway easyPay = new EasyPayAdapter();
+        PaymentGateway payNow = new PayNowAdapter();
+
 
         System.out.println("[주문 1] 김하늘");
         orderService.placeOrder(kim, javaBook, 2, cardPay);
@@ -25,5 +27,8 @@ public class Application {
 
         System.out.println("[주문 3] 박서연");
         orderService.placeOrder(park, testBook, 1, cardPay);
+
+        System.out.println("[주문 4] 박서연");
+        orderService.placeOrder(park, javaBook, 1, payNow);
     }
 }
