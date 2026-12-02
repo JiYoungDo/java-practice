@@ -8,6 +8,7 @@ public class PayNowAdapter implements PaymentGateway{
 
     @Override
     public String pay(Customer customer, int amount) {
+
         if(payNowService.charge(amount, customer.getName()) <0){
             return null;
         }
