@@ -24,6 +24,7 @@ public class OrderService {
 
         System.out.println("이메일 알림: " + customer.getName() + "님 주문 " + order.getOrderNumber() + " 완료");
         System.out.println("SMS 알림: " + customer.getName() + "님 주문 " + order.getOrderNumber() + " 완료");
+        //System.out.println("알림톡 알림: " + customer.getName() + "님 주문 " + order.getOrderNumber() + " 완료");
         System.out.println("포인트 적립: " + order.getPrice() / 100);
         System.out.println("주문 결과: 완료");
     }
